@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import Avatar from "../assets/avatar.png";
+import Avatar from "../assets/Avatar.png";
 
 function NavigationBar({ setIsOpen }) {
   const [user, setUser] = useState(null);
